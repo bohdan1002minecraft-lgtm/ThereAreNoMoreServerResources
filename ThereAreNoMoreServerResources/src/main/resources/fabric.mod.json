@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "therearenomoreserverresources",
+  "version": "${version}",
+  "name": "ThereAreNoMoreServerResources",
+  "description": "Press Right Shift to edit any texture in the game, including textures from server resource packs.",
+  "authors": ["bohdanminecraft"],
+  "license": "MIT",
+  "icon": "assets/texmenu/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["texmenu.TexMenu"] },
+  "mixins": ["texmenu.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" },
+  "breaks": { "firstsnow": "*", "texmenu": "*" }
+}
